@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruth's Pocket Party</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/" } }
+  </script>
+</head>
+<body>
+  <div id="loading">Loading the island...</div>
+  <div id="hud">
+    Find the 5 pocket parts: <strong id="count">0 / 5</strong>
+    <span>Time: <strong id="timer">0:00.0</strong></span>
+    <button id="music-toggle" type="button" aria-pressed="false" title="Mute music">Mute music</button>
+  </div>
+  <div id="start-screen">
+    <section>
+      <h1>Ruth's Pocket Party</h1>
+      <p>Find all five pocket parts scattered across the floating islands.</p>
+      <p>WASD or arrows to move, Space to jump, drag the mouse to look.</p>
+      <p id="best-time">Best time: none yet</p>
+      <button id="play" type="button">Play</button>
+    </section>
+  </div>
+  <div id="message" hidden>
+    <h1 id="title">Pocket Party!</h1>
+    <p id="detail">You found every part.</p>
+    <button id="restart">Play again</button>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
